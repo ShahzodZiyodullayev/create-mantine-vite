@@ -19,8 +19,8 @@ yarn dev
 
 ## What you get
 
-- **React 19** + **TypeScript 5.8** + **Vite 7**
-- **Mantine 8** — core, hooks, form, modals, notifications, emotion
+- **React 19** + **TypeScript 5.9** + **Vite 8**
+- **Mantine 9** — core, hooks, form, modals, notifications, emotion
 - **Redux Toolkit** — auth state and global error slice
 - **TanStack Query 5** — server state with cache and invalidation
 - **React Router 7** — lazy routes + route-level error boundaries

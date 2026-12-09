@@ -26,8 +26,8 @@ Open `http://localhost:5173` and you have a running app with a real login page.
 
 | Area | What is already wired up |
 |---|---|
-| **Core** | React 19 · TypeScript 5.8 · Vite 7 |
-| **UI** | Mantine 8 — core, hooks, form, modals, notifications, emotion · Font Awesome 6 |
+| **Core** | React 19 · TypeScript 5.9 · Vite 8 |
+| **UI** | Mantine 9 — core, hooks, form, modals, notifications, emotion · Font Awesome 7 |
 | **Server state** | TanStack Query 5 — caching, invalidation, loading and error states |
 | **Client state** | Redux Toolkit 2 — auth session and a global error slice |
 | **Routing** | React Router 7 — lazy routes with route-level error boundaries |
